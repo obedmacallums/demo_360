@@ -1,0 +1,4222 @@
+{
+ "conexiones": {
+  "modo": "lineal",
+  "separacion_m": 11.1,
+  "radio_m": null,
+  "max_hotspots": 2,
+  "separacion_angular_grados": 60.0
+ },
+ "conexionesManuales": {
+  "pares": []
+ },
+ "pannellum": {
+  "default": {
+   "firstScene": "0001",
+   "title": "Car  3 Integ",
+   "autoLoad": true,
+   "compass": true,
+   "sceneFadeDuration": 400
+  },
+  "scenes": {
+   "0001": {
+    "type": "multires",
+    "northOffset": 184.2305670522793,
+    "yaw": -16.69257692853148,
+    "pitch": -10.200353820374685,
+    "hfov": 100.0,
+    "gnss": {
+     "lat": -33.445899865675315,
+     "lon": -70.6228946559834,
+     "alt": 601.0718313748397,
+     "rumbo": 184.2305670522793,
+     "instante": "2026-12-02T19:03:34.877400+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0001",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0002",
+      "yaw": -18.495889743778264,
+      "pitch": -11.008563093255988,
+      "distanciaM": 10.850449615834425,
+      "text": "10,9 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0002": {
+    "type": "multires",
+    "northOffset": 184.33038496722187,
+    "gnss": {
+     "lat": -33.44599443722473,
+     "lon": -70.6228658390514,
+     "alt": 600.9610346586148,
+     "rumbo": 184.33038496722187,
+     "instante": "2026-12-02T19:03:36.145333+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0002",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0001",
+      "yaw": 161.40430725936517,
+      "pitch": -9.876922148560288,
+      "distanciaM": 10.850448897539284,
+      "text": "10,9 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0003",
+      "yaw": -18.233459112194936,
+      "pitch": -12.24074194839272,
+      "distanciaM": 9.581978576392626,
+      "text": "9,6 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0003": {
+    "type": "multires",
+    "northOffset": 184.55524941749988,
+    "gnss": {
+     "lat": -33.446078085474646,
+     "lon": -70.62284102424947,
+     "alt": 600.882204392727,
+     "rumbo": 184.55524941749988,
+     "instante": "2026-12-02T19:03:37.213067+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0003",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0002",
+      "yaw": 161.54168932462073,
+      "pitch": -11.337378932421563,
+      "distanciaM": 9.581978042912139,
+      "text": "9,6 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0004",
+      "yaw": -18.28789555055519,
+      "pitch": -12.03978715401386,
+      "distanciaM": 10.107635124315141,
+      "text": "10,1 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0004": {
+    "type": "multires",
+    "northOffset": 183.62170723215044,
+    "gnss": {
+     "lat": -33.44616638715104,
+     "lon": -70.62281516277775,
+     "alt": 600.7264231114174,
+     "rumbo": 183.62170723215044,
+     "instante": "2026-12-02T19:03:38.280800+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0004",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0003",
+      "yaw": 162.64566008515249,
+      "pitch": -10.340327909255098,
+      "distanciaM": 10.107634544457119,
+      "text": "10,1 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0005",
+      "yaw": -18.03195084036713,
+      "pitch": -10.674895027920407,
+      "distanciaM": 11.1,
+      "text": "12,1 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0005": {
+    "type": "multires",
+    "northOffset": 183.3639814988711,
+    "gnss": {
+     "lat": -33.44627166788864,
+     "lon": -70.62278274255675,
+     "alt": 600.6258836855902,
+     "rumbo": 183.3639814988711,
+     "instante": "2026-12-02T19:03:39.482000+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0005",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0004",
+      "yaw": 162.22579165479954,
+      "pitch": -9.751710858226524,
+      "distanciaM": 11.1,
+      "text": "12,1 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0006",
+      "yaw": -18.058753791448993,
+      "pitch": -12.13986644174153,
+      "distanciaM": 9.686948942666277,
+      "text": "9,7 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0006": {
+    "type": "multires",
+    "northOffset": 184.40450368997196,
+    "gnss": {
+     "lat": -33.44635593520066,
+     "lon": -70.62275625787588,
+     "alt": 600.5421307613024,
+     "rumbo": 184.40450368997196,
+     "instante": "2026-12-02T19:03:40.416267+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0006",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0005",
+      "yaw": 160.90073767532215,
+      "pitch": -11.189638958166134,
+      "distanciaM": 9.686948337104205,
+      "text": "9,7 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0007",
+      "yaw": -18.34971384805334,
+      "pitch": -11.116019252860616,
+      "distanciaM": 10.786822107070783,
+      "text": "10,8 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0007": {
+    "type": "multires",
+    "northOffset": 184.21384700562575,
+    "gnss": {
+     "lat": -33.44645008426262,
+     "lon": -70.6227282397428,
+     "alt": 600.4227082711785,
+     "rumbo": 184.21384700562575,
+     "instante": "2026-12-02T19:03:41.484000+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0007",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0006",
+      "yaw": 161.84095738181156,
+      "pitch": -9.889565649012155,
+      "distanciaM": 10.7868214270871,
+      "text": "10,8 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0008",
+      "yaw": -17.931926202509317,
+      "pitch": -10.700998248839818,
+      "distanciaM": 11.1,
+      "text": "11,2 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0008": {
+    "type": "multires",
+    "northOffset": 184.54861792851796,
+    "gnss": {
+     "lat": -33.446547757731814,
+     "lon": -70.6226996649084,
+     "alt": 600.3244406275724,
+     "rumbo": 184.54861792851796,
+     "instante": "2026-12-02T19:03:42.618467+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0008",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0007",
+      "yaw": 161.73331773815028,
+      "pitch": -9.725451319673938,
+      "distanciaM": 11.1,
+      "text": "11,2 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0009",
+      "yaw": -18.35706986451322,
+      "pitch": -11.690958167576914,
+      "distanciaM": 10.247522698463804,
+      "text": "10,2 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0009": {
+    "type": "multires",
+    "northOffset": 184.03572061933673,
+    "gnss": {
+     "lat": -33.44663725246137,
+     "lon": -70.62267330344761,
+     "alt": 600.2039671544688,
+     "rumbo": 184.03572061933673,
+     "instante": "2026-12-02T19:03:43.819667+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0009",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0008",
+      "yaw": 162.15584114634873,
+      "pitch": -10.393261751064966,
+      "distanciaM": 10.24752209615895,
+      "text": "10,2 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0010",
+      "yaw": -17.895673453333956,
+      "pitch": -13.492812004935168,
+      "distanciaM": 8.833651582229992,
+      "text": "8,8 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0010": {
+    "type": "multires",
+    "northOffset": 183.72020475210985,
+    "gnss": {
+     "lat": -33.44671438235024,
+     "lon": -70.62265049600894,
+     "alt": 600.0843671029752,
+     "rumbo": 183.72020475210985,
+     "instante": "2026-12-02T19:03:45.087600+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0010",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0009",
+      "yaw": 162.41985426310782,
+      "pitch": -12.017061116512998,
+      "distanciaM": 8.833651131480904,
+      "text": "8,8 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0011",
+      "yaw": -4.50116824240942,
+      "pitch": -10.9477481253458,
+      "distanciaM": 10.908326920359436,
+      "text": "10,9 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0011": {
+    "type": "multires",
+    "northOffset": 183.5118943389198,
+    "gnss": {
+     "lat": -33.44681247417826,
+     "lon": -70.62264889352322,
+     "alt": 599.9743252277277,
+     "rumbo": 183.5118943389198,
+     "instante": "2026-12-02T19:03:47.289800+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0011",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0010",
+      "yaw": 175.7071430538457,
+      "pitch": -9.829389944756592,
+      "distanciaM": 10.908326918067708,
+      "text": "10,9 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0012",
+      "yaw": 52.490684402396,
+      "pitch": -11.213117015158765,
+      "distanciaM": 10.87363927817084,
+      "text": "10,9 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0012": {
+    "type": "multires",
+    "northOffset": 183.3098963624931,
+    "gnss": {
+     "lat": -33.44686715343719,
+     "lon": -70.62274605725425,
+     "alt": 599.8186995992393,
+     "rumbo": 183.3098963624931,
+     "instante": "2026-12-02T19:03:49.425267+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0012",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0011",
+      "yaw": -127.30733436481464,
+      "pitch": -9.626824117714914,
+      "distanciaM": 10.873634566699062,
+      "text": "10,9 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0013",
+      "yaw": 72.6309248770136,
+      "pitch": -12.230537288387627,
+      "distanciaM": 9.811549524750221,
+      "text": "9,8 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0013": {
+    "type": "multires",
+    "northOffset": 183.17102275369976,
+    "gnss": {
+     "lat": -33.44688858841124,
+     "lon": -70.62284863939794,
+     "alt": 599.6918931021281,
+     "rumbo": 183.17102275369976,
+     "instante": "2026-12-02T19:03:50.893400+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0013",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0012",
+      "yaw": -107.23020485070799,
+      "pitch": -10.808681334188664,
+      "distanciaM": 9.811547243202092,
+      "text": "9,8 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0014",
+      "yaw": 73.05837929752315,
+      "pitch": -10.799177006962717,
+      "distanciaM": 11.1,
+      "text": "11,4 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0014": {
+    "type": "multires",
+    "northOffset": 183.0321491449064,
+    "gnss": {
+     "lat": -33.44691299747423,
+     "lon": -70.62296800283946,
+     "alt": 599.5714255207123,
+     "rumbo": 183.0321491449064,
+     "instante": "2026-12-02T19:03:52.361533+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0014",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0013",
+      "yaw": -106.80275082132518,
+      "pitch": -9.6266070085563,
+      "distanciaM": 11.1,
+      "text": "11,4 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0015",
+      "yaw": 72.76969484752667,
+      "pitch": -12.171733883891617,
+      "distanciaM": 9.77097068090662,
+      "text": "9,8 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0015": {
+    "type": "multires",
+    "northOffset": 182.9248377199297,
+    "gnss": {
+     "lat": -33.44693455049367,
+     "lon": -70.62307009842073,
+     "alt": 599.4639120566497,
+     "rumbo": 182.9248377199297,
+     "instante": "2026-12-02T19:03:53.496000+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0015",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0014",
+      "yaw": -107.12299711280995,
+      "pitch": -10.961587501997213,
+      "distanciaM": 9.77096839906587,
+      "text": "9,8 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0016",
+      "yaw": 72.10883644055667,
+      "pitch": -11.024413707147334,
+      "distanciaM": 11.1,
+      "text": "11,7 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0016": {
+    "type": "multires",
+    "northOffset": 182.79858898466307,
+    "gnss": {
+     "lat": -33.446961815480684,
+     "lon": -70.62319233531714,
+     "alt": 599.292018747879,
+     "rumbo": 182.79858898466307,
+     "instante": "2026-12-02T19:03:54.830667+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0016",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0015",
+      "yaw": -107.76491931751191,
+      "pitch": -9.39938012238246,
+      "distanciaM": 11.1,
+      "text": "11,7 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0017",
+      "yaw": 72.64359591245386,
+      "pitch": -10.80953147277335,
+      "distanciaM": 11.031582985859686,
+      "text": "11,0 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0017": {
+    "type": "multires",
+    "northOffset": 182.67234024939634,
+    "gnss": {
+     "lat": -33.44698675244025,
+     "lon": -70.62330741760033,
+     "alt": 599.1857297402478,
+     "rumbo": 182.67234024939634,
+     "instante": "2026-12-02T19:03:56.165333+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0017",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0016",
+      "yaw": -107.23015935976066,
+      "pitch": -9.740610569440507,
+      "distanciaM": 11.031580014713864,
+      "text": "11,0 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0018",
+      "yaw": 73.69826432727987,
+      "pitch": -11.6204951113423,
+      "distanciaM": 9.984955398684301,
+      "text": "10,0 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0018": {
+    "type": "multires",
+    "northOffset": 182.54609151412964,
+    "gnss": {
+     "lat": -33.44700791223942,
+     "lon": -70.62341200605371,
+     "alt": 599.132390290164,
+     "rumbo": 182.54609151412964,
+     "instante": "2026-12-02T19:03:57.500000+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0018",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0017",
+      "yaw": -106.17549013831223,
+      "pitch": -11.03196846055627,
+      "distanciaM": 9.984953098119888,
+      "text": "10,0 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0019",
+      "yaw": 74.21589381478927,
+      "pitch": -12.024166063584737,
+      "distanciaM": 9.770960684366404,
+      "text": "9,8 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0019": {
+    "type": "multires",
+    "northOffset": 182.41353034209965,
+    "gnss": {
+     "lat": -33.44702803472625,
+     "lon": -70.62351452014775,
+     "alt": 599.0512007305927,
+     "rumbo": 182.41353034209965,
+     "instante": "2026-12-02T19:03:58.901400+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0019",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0018",
+      "yaw": -105.65154797613215,
+      "pitch": -11.110302258971636,
+      "distanciaM": 9.770958536470758,
+      "text": "9,8 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0020",
+      "yaw": 73.30718024063918,
+      "pitch": -10.116861889348504,
+      "distanciaM": 11.1,
+      "text": "11,7 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0020": {
+    "type": "multires",
+    "northOffset": 182.2620318597796,
+    "gnss": {
+     "lat": -33.447053939827526,
+     "lon": -70.62363650478574,
+     "alt": 599.071631311273,
+     "rumbo": 182.2620318597796,
+     "instante": "2026-12-02T19:04:00.503000+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0020",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0019",
+      "yaw": -106.54132536724913,
+      "pitch": -10.311024830967657,
+      "distanciaM": 11.1,
+      "text": "11,7 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0021",
+      "yaw": 73.49124144552087,
+      "pitch": -12.215078994850973,
+      "distanciaM": 9.89801561897691,
+      "text": "9,9 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0021": {
+    "type": "multires",
+    "northOffset": 182.13578312451293,
+    "gnss": {
+     "lat": -33.4470758462322,
+     "lon": -70.6237399057918,
+     "alt": 598.928877719306,
+     "rumbo": 182.13578312451293,
+     "instante": "2026-12-02T19:04:01.804300+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0021",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0020",
+      "yaw": -106.38251327083609,
+      "pitch": -10.627310110838247,
+      "distanciaM": 9.89801327056409,
+      "text": "9,9 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0022",
+      "yaw": 73.90194198277996,
+      "pitch": -10.820500003626139,
+      "distanciaM": 11.1,
+      "text": "11,8 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0022": {
+    "type": "multires",
+    "northOffset": 181.97165976866623,
+    "gnss": {
+     "lat": -33.447101522476885,
+     "lon": -70.62386367377047,
+     "alt": 598.7992977060493,
+     "rumbo": 181.97165976866623,
+     "instante": "2026-12-02T19:04:03.539367+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0022",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0021",
+      "yaw": -105.93393863278331,
+      "pitch": -9.605123283088535,
+      "distanciaM": 11.1,
+      "text": "11,8 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0023",
+      "yaw": 79.69058649344299,
+      "pitch": -10.810687138315501,
+      "distanciaM": 10.308821059197326,
+      "text": "10,3 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0023": {
+    "type": "multires",
+    "northOffset": 181.6181633099195,
+    "gnss": {
+     "lat": -33.44711496610762,
+     "lon": -70.62397360917689,
+     "alt": 598.830792012787,
+     "rumbo": 181.6181633099195,
+     "instante": "2026-12-02T19:04:07.276433+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0023",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0022",
+      "yaw": -99.95591832191735,
+      "pitch": -11.148075627146584,
+      "distanciaM": 10.30881949502373,
+      "text": "10,3 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0024",
+      "yaw": 117.8095936547727,
+      "pitch": -20.362822868099215,
+      "distanciaM": 5.627443472539067,
+      "text": "5,6 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0024": {
+    "type": "multires",
+    "northOffset": 181.4035404599661,
+    "gnss": {
+     "lat": -33.44709010069333,
+     "lon": -70.62402643674923,
+     "alt": 598.7421200054221,
+     "rumbo": 181.4035404599661,
+     "instante": "2026-12-02T19:04:09.545367+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0024",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0023",
+      "yaw": -61.975790524098926,
+      "pitch": -18.759749054604857,
+      "distanciaM": 5.627444696332033,
+      "text": "5,6 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0025",
+      "yaw": 153.1013311212153,
+      "pitch": -9.902219093611837,
+      "distanciaM": 10.58301309171045,
+      "text": "10,6 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0025": {
+    "type": "multires",
+    "northOffset": 181.19523004677606,
+    "gnss": {
+     "lat": -33.44700419336358,
+     "lon": -70.62407553426436,
+     "alt": 598.8946661699902,
+     "rumbo": 181.19523004677606,
+     "instante": "2026-12-02T19:04:11.747567+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0025",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0024",
+      "yaw": -26.690380512804012,
+      "pitch": -11.496919299040158,
+      "distanciaM": 10.583015033676569,
+      "text": "10,6 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0026",
+      "yaw": 165.75546427959455,
+      "pitch": -10.309836066439114,
+      "distanciaM": 10.33936643011753,
+      "text": "10,3 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0026": {
+    "type": "multires",
+    "northOffset": 181.02479425416604,
+    "gnss": {
+     "lat": -33.446913610418754,
+     "lon": -70.62410069598981,
+     "alt": 599.0138511816311,
+     "rumbo": 181.02479425416604,
+     "instante": "2026-12-02T19:04:13.549367+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0026",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0025",
+      "yaw": -14.074113089035734,
+      "pitch": -11.58307760275122,
+      "distanciaM": 10.33936698058865,
+      "text": "10,3 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0027",
+      "yaw": 165.5557869929578,
+      "pitch": -10.949640832992513,
+      "distanciaM": 9.951913798926732,
+      "text": "10,0 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0027": {
+    "type": "multires",
+    "northOffset": 180.87960820860934,
+    "gnss": {
+     "lat": -33.44682655429348,
+     "lon": -70.62412558927255,
+     "alt": 599.0884711174137,
+     "rumbo": 180.87960820860934,
+     "instante": "2026-12-02T19:04:15.084233+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0027",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0026",
+      "yaw": -14.299039942779757,
+      "pitch": -11.775486399762663,
+      "distanciaM": 9.951914336896278,
+      "text": "10,0 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0028",
+      "yaw": 165.5448633617401,
+      "pitch": -9.85765204270129,
+      "distanciaM": 10.775603781536162,
+      "text": "10,8 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0028": {
+    "type": "multires",
+    "northOffset": 180.721797289526,
+    "gnss": {
+     "lat": -33.44673235442121,
+     "lon": -70.62415285056986,
+     "alt": 599.2160331071537,
+     "rumbo": 180.721797289526,
+     "instante": "2026-12-02T19:04:16.752567+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0028",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0027",
+      "yaw": -14.297339916721114,
+      "pitch": -11.16896392240089,
+      "distanciaM": 10.77560442630163,
+      "text": "10,8 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0029",
+      "yaw": 165.85612642340425,
+      "pitch": -10.484937590794411,
+      "distanciaM": 10.648964990706649,
+      "text": "10,6 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0029": {
+    "type": "multires",
+    "northOffset": 180.56398637044265,
+    "gnss": {
+     "lat": -33.4466392017484,
+     "lon": -70.62417949254858,
+     "alt": 599.2452596212304,
+     "rumbo": 180.56398637044265,
+     "instante": "2026-12-02T19:04:18.420900+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0029",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0028",
+      "yaw": -13.986076550337543,
+      "pitch": -10.78872200162256,
+      "distanciaM": 10.648965606904673,
+      "text": "10,6 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0030",
+      "yaw": 167.47156243839117,
+      "pitch": -10.539966193377268,
+      "distanciaM": 10.195361587629868,
+      "text": "10,2 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0030": {
+    "type": "multires",
+    "northOffset": 180.40617545135925,
+    "gnss": {
+     "lat": -33.44654950447503,
+     "lon": -70.62420227250637,
+     "alt": 599.3483041095237,
+     "rumbo": 180.40617545135925,
+     "instante": "2026-12-02T19:04:20.089233+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0030",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0029",
+      "yaw": -12.370638658343324,
+      "pitch": -11.655193953652935,
+      "distanciaM": 10.19536204071653,
+      "text": "10,2 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0031",
+      "yaw": 166.4772798330771,
+      "pitch": -10.405451189277704,
+      "distanciaM": 10.119742742148599,
+      "text": "10,1 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0031": {
+    "type": "multires",
+    "northOffset": 180.2483645322759,
+    "gnss": {
+     "lat": -33.44646086982417,
+     "lon": -70.62422702430709,
+     "alt": 599.4899885041604,
+     "rumbo": 180.2483645322759,
+     "instante": "2026-12-02T19:04:21.757567+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0031",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0030",
+      "yaw": -13.36492218744732,
+      "pitch": -11.949430919479576,
+      "distanciaM": 10.119743274680863,
+      "text": "10,1 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0032",
+      "yaw": 165.54974898806,
+      "pitch": -10.332458475302808,
+      "distanciaM": 10.429824256793964,
+      "text": "10,4 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0032": {
+    "type": "multires",
+    "northOffset": 180.07792873966585,
+    "gnss": {
+     "lat": -33.44636993887358,
+     "lon": -70.62425460366971,
+     "alt": 599.5884638601497,
+     "rumbo": 180.07792873966585,
+     "instante": "2026-12-02T19:04:23.559367+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0032",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0031",
+      "yaw": -14.279829504941944,
+      "pitch": -11.375999107080325,
+      "distanciaM": 10.429824914907567,
+      "text": "10,4 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0033",
+      "yaw": 166.19888943181968,
+      "pitch": -10.027119898192627,
+      "distanciaM": 10.623224430961736,
+      "text": "10,6 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0033": {
+    "type": "multires",
+    "northOffset": 179.88855563676586,
+    "gnss": {
+     "lat": -33.44627712919378,
+     "lon": -70.62428176605079,
+     "alt": 599.7101176946657,
+     "rumbo": 179.88855563676586,
+     "instante": "2026-12-02T19:04:25.561367+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0033",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0032",
+      "yaw": -13.611751593445547,
+      "pitch": -11.294419362703831,
+      "distanciaM": 10.623225070651905,
+      "text": "10,6 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0034",
+      "yaw": 174.023986753474,
+      "pitch": -10.039054886775977,
+      "distanciaM": 10.150896600406554,
+      "text": "10,2 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0034": {
+    "type": "multires",
+    "northOffset": 179.6423706029958,
+    "gnss": {
+     "lat": -33.446186354750665,
+     "lon": -70.62429336822886,
+     "alt": 599.9131055398092,
+     "rumbo": 179.6423706029958,
+     "instante": "2026-12-02T19:04:28.163967+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0034",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0033",
+      "yaw": -5.729834535432474,
+      "pitch": -12.244674925786482,
+      "distanciaM": 10.150896719869918,
+      "text": "10,2 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0035",
+      "yaw": 179.99747454755504,
+      "pitch": -10.741368261209464,
+      "distanciaM": 10.48026829200181,
+      "text": "10,5 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0035": {
+    "type": "multires",
+    "northOffset": 168.85058627160208,
+    "gnss": {
+     "lat": -33.4460921052956,
+     "lon": -70.62429407825593,
+     "alt": 599.9250001748792,
+     "rumbo": 168.85058627160208,
+     "instante": "2026-12-02T19:05:07.303067+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0035",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0034",
+      "yaw": 10.789258487630775,
+      "pitch": -10.866854550829016,
+      "distanciaM": 10.480268292451747,
+      "text": "10,5 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0036",
+      "yaw": -121.57275770302071,
+      "pitch": -9.921450412945841,
+      "distanciaM": 10.517113204798495,
+      "text": "10,5 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0036": {
+    "type": "multires",
+    "northOffset": 171.017251245767,
+    "gnss": {
+     "lat": -33.44602793624924,
+     "lon": -70.62421080289182,
+     "alt": 600.0854124852634,
+     "rumbo": 171.017251245767,
+     "instante": "2026-12-02T19:05:10.005767+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0036",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0035",
+      "yaw": 56.26059844872961,
+      "pitch": -11.608145126152019,
+      "distanciaM": 10.517117403910136,
+      "text": "10,5 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0037",
+      "yaw": -99.41995350292923,
+      "pitch": -9.378037199004295,
+      "distanciaM": 11.1,
+      "text": "11,3 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0037": {
+    "type": "multires",
+    "northOffset": 171.4866036910335,
+    "gnss": {
+     "lat": -33.445995909751396,
+     "lon": -70.62409543924528,
+     "alt": 600.2549026598946,
+     "rumbo": 171.4866036910335,
+     "instante": "2026-12-02T19:05:11.874300+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0037",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0036",
+      "yaw": 80.11070038862613,
+      "pitch": -11.045536775278341,
+      "distanciaM": 11.1,
+      "text": "11,3 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0038",
+      "yaw": -95.89910598444759,
+      "pitch": -9.784062320550179,
+      "distanciaM": 11.1,
+      "text": "11,3 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0038": {
+    "type": "multires",
+    "northOffset": 170.45923373662015,
+    "gnss": {
+     "lat": -33.44597052639207,
+     "lon": -70.62397706495949,
+     "alt": 600.3426349152486,
+     "rumbo": 170.45923373662015,
+     "instante": "2026-12-02T19:05:13.409167+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0038",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0037",
+      "yaw": 85.128268011829,
+      "pitch": -10.64272424763568,
+      "distanciaM": 11.1,
+      "text": "11,3 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0039",
+      "yaw": -95.01730679208215,
+      "pitch": -9.610901456729282,
+      "distanciaM": 10.996502808999894,
+      "text": "11,0 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0039": {
+    "type": "multires",
+    "northOffset": 171.7865874769547,
+    "gnss": {
+     "lat": -33.44594566830051,
+     "lon": -70.6238623500804,
+     "alt": 600.4805634959083,
+     "rumbo": 171.7865874769547,
+     "instante": "2026-12-02T19:05:14.677100+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0039",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0038",
+      "yaw": 83.65534346229958,
+      "pitch": -11.002130710638564,
+      "distanciaM": 10.996505761210736,
+      "text": "11,0 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0040",
+      "yaw": -96.0114044345985,
+      "pitch": -9.805226126015949,
+      "distanciaM": 11.1,
+      "text": "11,4 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0040": {
+    "type": "multires",
+    "northOffset": 170.38542639526673,
+    "gnss": {
+     "lat": -33.44592055318924,
+     "lon": -70.62374361475568,
+     "alt": 600.5641667718678,
+     "rumbo": 170.38542639526673,
+     "instante": "2026-12-02T19:05:16.011767+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0040",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0039",
+      "yaw": 85.38976059853695,
+      "pitch": -10.621671637859935,
+      "distanciaM": 11.1,
+      "text": "11,4 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0041",
+      "yaw": -94.35778261683988,
+      "pitch": -12.512715985491077,
+      "distanciaM": 8.517094641825306,
+      "text": "8,5 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0041": {
+    "type": "multires",
+    "northOffset": 170.26653609479632,
+    "gnss": {
+     "lat": -33.44590205878233,
+     "lon": -70.62365453373596,
+     "alt": 600.6739890996872,
+     "rumbo": 170.26653609479632,
+     "instante": "2026-12-02T19:05:17.079500+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0041",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0040",
+      "yaw": 85.76111054597794,
+      "pitch": -13.913019890819164,
+      "distanciaM": 8.517096351894487,
+      "text": "8,5 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0042",
+      "yaw": -94.20100808953192,
+      "pitch": -9.621479040546836,
+      "distanciaM": 11.1,
+      "text": "12,7 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0042": {
+    "type": "multires",
+    "northOffset": 170.6561278975695,
+    "gnss": {
+     "lat": -33.445874532661165,
+     "lon": -70.623521575032,
+     "alt": 600.8094442118985,
+     "rumbo": 170.6561278975695,
+     "instante": "2026-12-02T19:05:18.814567+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0042",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0041",
+      "yaw": 85.4094043572374,
+      "pitch": -10.804267114197266,
+      "distanciaM": 11.1,
+      "text": "12,7 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0043",
+      "yaw": -94.45734122670434,
+      "pitch": -10.860538812928693,
+      "distanciaM": 10.134758398704927,
+      "text": "10,1 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0043": {
+    "type": "multires",
+    "northOffset": 169.99655029966954,
+    "gnss": {
+     "lat": -33.445852789876135,
+     "lon": -70.62341549647736,
+     "alt": 600.8650353338804,
+     "rumbo": 169.99655029966954,
+     "instante": "2026-12-02T19:05:20.616367+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0043",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0042",
+      "yaw": 86.20223969832642,
+      "pitch": -11.465527629007132,
+      "distanciaM": 10.13476079450751,
+      "text": "10,1 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0044",
+      "yaw": -93.5378501398955,
+      "pitch": -9.828354720568742,
+      "distanciaM": 10.994145628854207,
+      "text": "11,0 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0044": {
+    "type": "multires",
+    "northOffset": 169.51142877180433,
+    "gnss": {
+     "lat": -33.445829639202316,
+     "lon": -70.62330029586568,
+     "alt": 600.9604130109161,
+     "rumbo": 169.51142877180433,
+     "instante": "2026-12-02T19:05:24.086500+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0044",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0043",
+      "yaw": 86.94727486891787,
+      "pitch": -10.790604991551179,
+      "distanciaM": 10.99414840221034,
+      "text": "11,0 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0045",
+      "yaw": -93.72200608022104,
+      "pitch": -9.66269299840031,
+      "distanciaM": 11.1,
+      "text": "11,1 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0045": {
+    "type": "multires",
+    "northOffset": 159.68382509074445,
+    "gnss": {
+     "lat": -33.445805072422225,
+     "lon": -70.62318403170987,
+     "alt": 601.070767975564,
+     "rumbo": 159.68382509074445,
+     "instante": "2026-12-02T19:06:04.760467+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0045",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0044",
+      "yaw": 96.10560146245217,
+      "pitch": -10.763348056782416,
+      "distanciaM": 11.1,
+      "text": "11,1 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0046",
+      "yaw": -84.00672129224304,
+      "pitch": -9.812697299701354,
+      "distanciaM": 11.031972274385353,
+      "text": "11,0 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0046": {
+    "type": "multires",
+    "northOffset": 161.84201063797326,
+    "gnss": {
+     "lat": -33.44578052851486,
+     "lon": -70.62306882532856,
+     "alt": 601.1626976542454,
+     "rumbo": 161.84201063797326,
+     "instante": "2026-12-02T19:06:06.762467+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0046",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0045",
+      "yaw": 93.83509704646315,
+      "pitch": -10.737185149679204,
+      "distanciaM": 11.03197520485493,
+      "text": "11,0 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0047",
+      "yaw": -85.16220293943908,
+      "pitch": -10.091437525352454,
+      "distanciaM": 10.541920659049339,
+      "text": "10,5 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0047": {
+    "type": "multires",
+    "northOffset": 160.73437300597806,
+    "gnss": {
+     "lat": -33.44575868595819,
+     "lon": -70.62295826154204,
+     "alt": 601.2865209446545,
+     "rumbo": 160.73437300597806,
+     "instante": "2026-12-02T19:06:08.297333+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0047",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0046",
+      "yaw": 95.945437927137,
+      "pitch": -11.390592127333294,
+      "distanciaM": 10.54192317268886,
+      "text": "10,5 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0048",
+      "yaw": -84.17497098520842,
+      "pitch": -9.957118864678344,
+      "distanciaM": 10.942492547212288,
+      "text": "10,9 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0048": {
+    "type": "multires",
+    "northOffset": 157.3388342750465,
+    "gnss": {
+     "lat": -33.44573581223932,
+     "lon": -70.62284355393645,
+     "alt": 601.3655073300761,
+     "rumbo": 157.3388342750465,
+     "instante": "2026-12-02T19:06:09.698733+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0048",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0047",
+      "yaw": 99.22057116135181,
+      "pitch": -10.757523796434354,
+      "distanciaM": 10.94249527680759,
+      "text": "10,9 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0049",
+      "yaw": -81.31390782817094,
+      "pitch": -9.799925380522694,
+      "distanciaM": 11.08549444689395,
+      "text": "11,1 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0049": {
+    "type": "multires",
+    "northOffset": 157.72557090055705,
+    "gnss": {
+     "lat": -33.44571173610397,
+     "lon": -70.62272761141922,
+     "alt": 601.4507248225725,
+     "rumbo": 157.72557090055705,
+     "instante": "2026-12-02T19:06:10.966667+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0049",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0048",
+      "yaw": 98.29935927318007,
+      "pitch": -10.653038518105644,
+      "distanciaM": 11.085497344306368,
+      "text": "11,1 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0050",
+      "yaw": -82.03708628992676,
+      "pitch": -10.455935555994373,
+      "distanciaM": 10.433343983196103,
+      "text": "10,4 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0050": {
+    "type": "multires",
+    "northOffset": 157.07080354720546,
+    "gnss": {
+     "lat": -33.44568854208221,
+     "lon": -70.62261865107945,
+     "alt": 601.5253172278901,
+     "rumbo": 157.07080354720546,
+     "instante": "2026-12-02T19:06:12.034400+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0050",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0049",
+      "yaw": 98.61768473295422,
+      "pitch": -11.246147529785894,
+      "distanciaM": 10.433346602479201,
+      "text": "10,4 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0051",
+      "yaw": -81.40510964584317,
+      "pitch": -10.651943393773047,
+      "distanciaM": 10.169257487254624,
+      "text": "10,2 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0051": {
+    "type": "multires",
+    "northOffset": 156.8836482338769,
+    "gnss": {
+     "lat": -33.44566589989508,
+     "lon": -70.62251245953351,
+     "alt": 601.6126486288713,
+     "rumbo": 156.8836482338769,
+     "instante": "2026-12-02T19:06:12.968667+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0051",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0050",
+      "yaw": 98.78204925492668,
+      "pitch": -11.599362659466726,
+      "distanciaM": 10.16925997898978,
+      "text": "10,2 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0052",
+      "yaw": -81.17260793514488,
+      "pitch": -9.64547594799518,
+      "distanciaM": 11.1,
+      "text": "12,4 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0052": {
+    "type": "multires",
+    "northOffset": 157.10366181213362,
+    "gnss": {
+     "lat": -33.44563838039095,
+     "lon": -70.62238296630147,
+     "alt": 601.7394366329204,
+     "rumbo": 157.10366181213362,
+     "instante": "2026-12-02T19:06:14.036400+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0052",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0051",
+      "yaw": 98.6073828341722,
+      "pitch": -10.780444473446277,
+      "distanciaM": 11.1,
+      "text": "12,4 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0053",
+      "yaw": -81.49262086980902,
+      "pitch": -9.993616220203107,
+      "distanciaM": 11.1,
+      "text": "11,3 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0053": {
+    "type": "multires",
+    "northOffset": 156.7174021138104,
+    "gnss": {
+     "lat": -33.445613222542136,
+     "lon": -70.6222654438595,
+     "alt": 601.7841056885951,
+     "rumbo": 156.7174021138104,
+     "instante": "2026-12-02T19:06:15.004033+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0053",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0052",
+      "yaw": 98.89364282843093,
+      "pitch": -10.434024715594624,
+      "distanciaM": 11.1,
+      "text": "11,3 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0054",
+      "yaw": -81.09889959729966,
+      "pitch": -13.523130712046841,
+      "distanciaM": 8.164588744717653,
+      "text": "8,2 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0054": {
+    "type": "multires",
+    "northOffset": 156.11670947774934,
+    "gnss": {
+     "lat": -33.44559498522814,
+     "lon": -70.62218020393165,
+     "alt": 601.8204749338342,
+     "rumbo": 156.11670947774934,
+     "instante": "2026-12-02T19:06:15.671367+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0054",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0053",
+      "yaw": 99.50179593698556,
+      "pitch": -14.004679148071242,
+      "distanciaM": 8.164590355382233,
+      "text": "8,2 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0055",
+      "yaw": -80.33855064032547,
+      "pitch": -9.71269172026203,
+      "distanciaM": 11.1,
+      "text": "14,2 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0055": {
+    "type": "multires",
+    "northOffset": 157.12014018597563,
+    "gnss": {
+     "lat": -33.44556368774567,
+     "lon": -70.62203220888063,
+     "alt": 601.9482338253995,
+     "rumbo": 157.12014018597563,
+     "instante": "2026-12-02T19:06:16.739100+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0055",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0054",
+      "yaw": 98.65802357457932,
+      "pitch": -10.713678650318158,
+      "distanciaM": 11.1,
+      "text": "14,2 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0056",
+      "yaw": -81.13143460325612,
+      "pitch": -11.178975620091078,
+      "distanciaM": 9.692826644161942,
+      "text": "9,7 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0056": {
+    "type": "multires",
+    "northOffset": 156.94234060552446,
+    "gnss": {
+     "lat": -33.44554258281794,
+     "lon": -70.6219308483625,
+     "alt": 602.0326983757517,
+     "rumbo": 156.94234060552446,
+     "instante": "2026-12-02T19:06:17.473167+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0056",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0055",
+      "yaw": 99.04636825188993,
+      "pitch": -12.13674097702914,
+      "distanciaM": 9.692828864213856,
+      "text": "9,7 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0057",
+      "yaw": -80.57476991420619,
+      "pitch": -10.295265156266085,
+      "distanciaM": 10.558075867783524,
+      "text": "10,6 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0057": {
+    "type": "multires",
+    "northOffset": 156.7244857402872,
+    "gnss": {
+     "lat": -33.44552020359398,
+     "lon": -70.62182025996044,
+     "alt": 602.1148721077685,
+     "rumbo": 156.7244857402872,
+     "instante": "2026-12-02T19:06:18.273967+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0057",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0056",
+      "yaw": 99.64308833685982,
+      "pitch": -11.156222168414267,
+      "distanciaM": 10.558078440377974,
+      "text": "10,6 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0058",
+      "yaw": -80.72730161399731,
+      "pitch": -9.792560494375735,
+      "distanciaM": 11.1,
+      "text": "12,2 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0058": {
+    "type": "multires",
+    "northOffset": 155.38090492563492,
+    "gnss": {
+     "lat": -33.44549365530674,
+     "lon": -70.62169267634727,
+     "alt": 602.2073959021154,
+     "rumbo": 155.38090492563492,
+     "instante": "2026-12-02T19:06:19.208233+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0058",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0057",
+      "yaw": 100.61628331765735,
+      "pitch": -10.634271389073907,
+      "distanciaM": 11.1,
+      "text": "12,2 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0059",
+      "yaw": -79.92970694639777,
+      "pitch": -9.921089894893083,
+      "distanciaM": 10.842128475427998,
+      "text": "10,8 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0059": {
+    "type": "multires",
+    "northOffset": 155.7925257162136,
+    "gnss": {
+     "lat": -33.445469161456494,
+     "lon": -70.6215795677627,
+     "alt": 602.3110288816009,
+     "rumbo": 155.7925257162136,
+     "instante": "2026-12-02T19:06:20.009033+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0059",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0058",
+      "yaw": 99.65867619684752,
+      "pitch": -10.980323321322718,
+      "distanciaM": 10.842131343732374,
+      "text": "10,8 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0060",
+      "yaw": -80.31853378886532,
+      "pitch": -12.278325754436258,
+      "distanciaM": 8.841763118040454,
+      "text": "8,8 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0060": {
+    "type": "multires",
+    "northOffset": 155.28902610143575,
+    "gnss": {
+     "lat": -33.445449217325994,
+     "lon": -70.62148731814514,
+     "alt": 602.3867161983459,
+     "rumbo": 155.28902610143575,
+     "instante": "2026-12-02T19:06:20.676367+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0060",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0059",
+      "yaw": 100.18496902444775,
+      "pitch": -13.211485753132752,
+      "distanciaM": 8.841765023048605,
+      "text": "8,8 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0061",
+      "yaw": -79.60636474242499,
+      "pitch": -9.776345079893874,
+      "distanciaM": 11.1,
+      "text": "12,5 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0061": {
+    "type": "multires",
+    "northOffset": 156.81204982190354,
+    "gnss": {
+     "lat": -33.44542133693537,
+     "lon": -70.62135639824015,
+     "alt": 602.4854446130444,
+     "rumbo": 156.81204982190354,
+     "instante": "2026-12-02T19:06:21.677367+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0061",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0060",
+      "yaw": 98.87061594966605,
+      "pitch": -10.650399539545385,
+      "distanciaM": 11.1,
+      "text": "12,5 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0062",
+      "yaw": -81.07498697597946,
+      "pitch": -9.695563271194889,
+      "distanciaM": 11.062656876533186,
+      "text": "11,1 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0062": {
+    "type": "multires",
+    "northOffset": 156.21143501444692,
+    "gnss": {
+     "lat": -33.44539682565165,
+     "lon": -70.62124084112774,
+     "alt": 602.5953517036696,
+     "rumbo": 156.21143501444692,
+     "instante": "2026-12-02T19:06:22.611633+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0062",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0061",
+      "yaw": 99.52563169731309,
+      "pitch": -10.797960404518733,
+      "distanciaM": 11.062659812770134,
+      "text": "11,1 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0063",
+      "yaw": -80.50218593219151,
+      "pitch": -10.942924007588676,
+      "distanciaM": 9.919754154139993,
+      "text": "9,9 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0063": {
+    "type": "multires",
+    "northOffset": 156.15049237522157,
+    "gnss": {
+     "lat": -33.44537480470317,
+     "lon": -70.62113723525414,
+     "alt": 602.6773999118533,
+     "rumbo": 156.15049237522157,
+     "instante": "2026-12-02T19:06:23.479167+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0063",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0062",
+      "yaw": 99.55876018630158,
+      "pitch": -11.85369016668716,
+      "distanciaM": 9.91975651894232,
+      "text": "9,9 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0064",
+      "yaw": -80.39976640209296,
+      "pitch": -9.893610427400285,
+      "distanciaM": 11.1,
+      "text": "12,6 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0064": {
+    "type": "multires",
+    "northOffset": 154.83937937288465,
+    "gnss": {
+     "lat": -33.44534698371163,
+     "lon": -70.62100594366227,
+     "alt": 602.7498827546983,
+     "rumbo": 154.83937937288465,
+     "instante": "2026-12-02T19:06:24.613633+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0064",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0063",
+      "yaw": 100.91135098421694,
+      "pitch": -10.533691248777496,
+      "distanciaM": 11.1,
+      "text": "12,6 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0065",
+      "yaw": -79.2214048400794,
+      "pitch": -11.301182787525214,
+      "distanciaM": 9.40779121155174,
+      "text": "9,4 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0065": {
+    "type": "multires",
+    "northOffset": 155.2150024857077,
+    "gnss": {
+     "lat": -33.445325968690085,
+     "lon": -70.62090772498732,
+     "alt": 602.8698186053122,
+     "rumbo": 155.2150024857077,
+     "instante": "2026-12-02T19:06:25.414433+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0065",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0064",
+      "yaw": 100.40297538682557,
+      "pitch": -12.69882953275556,
+      "distanciaM": 9.407793350109438,
+      "text": "9,4 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0066",
+      "yaw": -79.5500287035276,
+      "pitch": -10.203238530304992,
+      "distanciaM": 10.48330440275423,
+      "text": "10,5 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0066": {
+    "type": "multires",
+    "northOffset": 155.11314598439776,
+    "gnss": {
+     "lat": -33.4453026261191,
+     "lon": -70.6207982548442,
+     "alt": 602.9829626874707,
+     "rumbo": 155.11314598439776,
+     "instante": "2026-12-02T19:06:26.348700+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0066",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0065",
+      "yaw": 100.55183149631193,
+      "pitch": -11.396526309944056,
+      "distanciaM": 10.483307050841999,
+      "text": "10,5 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0067",
+      "yaw": -79.02515480055848,
+      "pitch": -10.030306308666635,
+      "distanciaM": 11.1,
+      "text": "12,7 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0067": {
+    "type": "multires",
+    "northOffset": 154.5620391784513,
+    "gnss": {
+     "lat": -33.44527525876032,
+     "lon": -70.62066584182841,
+     "alt": 603.0248285702271,
+     "rumbo": 154.5620391784513,
+     "instante": "2026-12-02T19:06:27.416433+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0067",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0066",
+      "yaw": 101.52595622405795,
+      "pitch": -10.397427686830612,
+      "distanciaM": 11.1,
+      "text": "12,7 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0068",
+      "yaw": -78.59818981939216,
+      "pitch": -9.620495403763679,
+      "distanciaM": 10.828230975974174,
+      "text": "10,8 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0068": {
+    "type": "multires",
+    "northOffset": 155.05279743756296,
+    "gnss": {
+     "lat": -33.44525164064367,
+     "lon": -70.62055262072437,
+     "alt": 603.1893859485277,
+     "rumbo": 155.05279743756296,
+     "instante": "2026-12-02T19:06:28.350700+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0068",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0067",
+      "yaw": 100.91105559207648,
+      "pitch": -11.304389839750675,
+      "distanciaM": 10.82823375078069,
+      "text": "10,8 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0069",
+      "yaw": -78.9592096356169,
+      "pitch": -10.867260236156003,
+      "distanciaM": 10.187266925533153,
+      "text": "10,2 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0069": {
+    "type": "multires",
+    "northOffset": 154.6963513979208,
+    "gnss": {
+     "lat": -33.4452296218883,
+     "lon": -70.62044604160987,
+     "alt": 603.2336639271225,
+     "rumbo": 154.6963513979208,
+     "instante": "2026-12-02T19:06:29.284967+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0069",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0068",
+      "yaw": 101.39723979694708,
+      "pitch": -11.3468320416305,
+      "distanciaM": 10.187269362049529,
+      "text": "10,2 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0070",
+      "yaw": -78.94848832916628,
+      "pitch": -9.869534754688756,
+      "distanciaM": 11.1,
+      "text": "11,4 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0070": {
+    "type": "multires",
+    "northOffset": 153.54028627292303,
+    "gnss": {
+     "lat": -33.44520434931715,
+     "lon": -70.62032680158495,
+     "alt": 603.304436348688,
+     "rumbo": 153.54028627292303,
+     "instante": "2026-12-02T19:06:30.352700+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0070",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0069",
+      "yaw": 102.20758077894112,
+      "pitch": -10.55766657459198,
+      "distanciaM": 11.1,
+      "text": "11,4 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0071",
+      "yaw": -78.03539064826333,
+      "pitch": -10.686794243177147,
+      "distanciaM": 10.002538515101167,
+      "text": "10,0 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0071": {
+    "type": "multires",
+    "northOffset": 153.38809267085634,
+    "gnss": {
+     "lat": -33.44518183382783,
+     "lon": -70.62022242688703,
+     "alt": 603.4168247061526,
+     "rumbo": 153.38809267085634,
+     "instante": "2026-12-02T19:06:31.286967+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0071",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0070",
+      "yaw": 102.11680655766895,
+      "pitch": -11.924800952899085,
+      "distanciaM": 10.002540948713238,
+      "text": "10,0 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0072",
+      "yaw": -77.73057316667087,
+      "pitch": -9.875989817242798,
+      "distanciaM": 11.045972898081024,
+      "text": "11,0 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0072": {
+    "type": "multires",
+    "northOffset": 153.19108851774425,
+    "gnss": {
+     "lat": -33.44515722587373,
+     "lon": -70.62010708520033,
+     "alt": 603.4937633600225,
+     "rumbo": 153.19108851774425,
+     "instante": "2026-12-02T19:06:32.354700+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0072",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0071",
+      "yaw": 102.4664348872991,
+      "pitch": -10.648806622406253,
+      "distanciaM": 11.045975839342965,
+      "text": "11,0 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0073",
+      "yaw": -77.27950358738289,
+      "pitch": -12.104238019210262,
+      "distanciaM": 8.975401014579692,
+      "text": "9,0 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0073": {
+    "type": "multires",
+    "northOffset": 153.27726066474244,
+    "gnss": {
+     "lat": -33.44513757765471,
+     "lon": -70.62001325904639,
+     "alt": 603.5689096974697,
+     "rumbo": 153.27726066474244,
+     "instante": "2026-12-02T19:06:33.088767+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0073",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0072",
+      "yaw": 102.63432732964952,
+      "pitch": -13.018248975136151,
+      "distanciaM": 8.975402927102392,
+      "text": "9,0 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0074",
+      "yaw": -77.27625908106084,
+      "pitch": -9.339343567826036,
+      "distanciaM": 11.1,
+      "text": "11,9 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0074": {
+    "type": "multires",
+    "northOffset": 152.8623892279337,
+    "gnss": {
+     "lat": -33.4451116433924,
+     "lon": -70.61988859143591,
+     "alt": 603.7562933297544,
+     "rumbo": 152.8623892279337,
+     "instante": "2026-12-02T19:06:34.089767+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0074",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0073",
+      "yaw": 103.13861637646369,
+      "pitch": -11.083817546621137,
+      "distanciaM": 11.1,
+      "text": "11,9 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0075",
+      "yaw": -77.09646478172974,
+      "pitch": -9.407036706793036,
+      "distanciaM": 11.1,
+      "text": "11,2 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0075": {
+    "type": "multires",
+    "northOffset": 152.1215374449357,
+    "gnss": {
+     "lat": -33.44508684239521,
+     "lon": -70.6197714217509,
+     "alt": 603.918976975386,
+     "rumbo": 152.1215374449357,
+     "instante": "2026-12-02T19:06:35.024033+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0075",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0074",
+      "yaw": 103.64439090549882,
+      "pitch": -11.016834627480021,
+      "distanciaM": 11.1,
+      "text": "11,2 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0076",
+      "yaw": -76.42425565656,
+      "pitch": -9.552071583996,
+      "distanciaM": 11.1,
+      "text": "11,5 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0076": {
+    "type": "multires",
+    "northOffset": 151.75941408178412,
+    "gnss": {
+     "lat": -33.44506124087909,
+     "lon": -70.61965107526412,
+     "alt": 604.0561399241485,
+     "rumbo": 151.75941408178412,
+     "instante": "2026-12-02T19:06:36.025033+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0076",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0075",
+      "yaw": 103.93787175463547,
+      "pitch": -10.873130244982377,
+      "distanciaM": 11.1,
+      "text": "11,5 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0077",
+      "yaw": -75.94915893436495,
+      "pitch": -11.156141439063664,
+      "distanciaM": 9.59507415265767,
+      "text": "9,6 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0077": {
+    "type": "multires",
+    "northOffset": 151.46971539126284,
+    "gnss": {
+     "lat": -33.44504008813696,
+     "lon": -70.61955081602011,
+     "alt": 604.1638956886061,
+     "rumbo": 151.46971539126284,
+     "instante": "2026-12-02T19:06:36.825833+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0077",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0076",
+      "yaw": 104.3405430765572,
+      "pitch": -12.38941298465034,
+      "distanciaM": 9.595076351813491,
+      "text": "9,6 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0078",
+      "yaw": -75.78573323641544,
+      "pitch": -9.839255276611263,
+      "distanciaM": 11.1,
+      "text": "13,3 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0078": {
+    "type": "multires",
+    "northOffset": 151.0834504705678,
+    "gnss": {
+     "lat": -33.44501059407916,
+     "lon": -70.61941230603271,
+     "alt": 604.2533497032034,
+     "rumbo": 151.0834504705678,
+     "instante": "2026-12-02T19:06:37.893567+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0078",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0077",
+      "yaw": 104.60053635176263,
+      "pitch": -10.587809536985374,
+      "distanciaM": 11.1,
+      "text": "13,3 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0079",
+      "yaw": -75.78522112453611,
+      "pitch": -10.931472945186751,
+      "distanciaM": 10.167871212776854,
+      "text": "10,2 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0079": {
+    "type": "multires",
+    "northOffset": 150.76961022250308,
+    "gnss": {
+     "lat": -33.44498738724665,
+     "lon": -70.61930630598333,
+     "alt": 604.2895333191782,
+     "rumbo": 150.76961022250308,
+     "instante": "2026-12-02T19:06:38.761100+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0079",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0078",
+      "yaw": 104.52862288628876,
+      "pitch": -11.324067259456362,
+      "distanciaM": 10.167873757768957,
+      "text": "10,2 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0080",
+      "yaw": -75.45403883333448,
+      "pitch": -10.85983455302303,
+      "distanciaM": 10.235797588056966,
+      "text": "10,2 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0080": {
+    "type": "multires",
+    "northOffset": 150.45576997443837,
+    "gnss": {
+     "lat": -33.44496405233209,
+     "lon": -70.61919958936069,
+     "alt": 604.3258699652151,
+     "rumbo": 150.45576997443837,
+     "instante": "2026-12-02T19:06:39.628633+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0080",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0079",
+      "yaw": 104.85980519418945,
+      "pitch": -11.251665985059715,
+      "distanciaM": 10.235800164597581,
+      "text": "10,2 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0081",
+      "yaw": -74.12134256119717,
+      "pitch": -10.318901847699125,
+      "distanciaM": 11.1,
+      "text": "11,7 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0081": {
+    "type": "multires",
+    "northOffset": 150.14192972637363,
+    "gnss": {
+     "lat": -33.444939098840464,
+     "lon": -70.6190765915368,
+     "alt": 604.3036559038377,
+     "rumbo": 150.14192972637363,
+     "instante": "2026-12-02T19:06:40.496167+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0081",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0080",
+      "yaw": 106.19250147055521,
+      "pitch": -10.108974857783332,
+      "distanciaM": 11.1,
+      "text": "11,7 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0082",
+      "yaw": -71.64596990717587,
+      "pitch": -11.536445845682676,
+      "distanciaM": 9.578253666223787,
+      "text": "9,6 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0082": {
+    "type": "multires",
+    "northOffset": 149.8763725933958,
+    "gnss": {
+     "lat": -33.44492191947313,
+     "lon": -70.61897543235817,
+     "alt": 604.3485924263998,
+     "rumbo": 149.8763725933958,
+     "instante": "2026-12-02T19:06:41.230233+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0082",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0081",
+      "yaw": 108.61958944336004,
+      "pitch": -12.051588167424507,
+      "distanciaM": 9.578255487683053,
+      "text": "9,6 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0083",
+      "yaw": -67.610548902301,
+      "pitch": -10.221546928617517,
+      "distanciaM": 11.1,
+      "text": "12,8 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0083": {
+    "type": "multires",
+    "northOffset": 149.51424923024422,
+    "gnss": {
+     "lat": -33.444906457021034,
+     "lon": -70.61883898811855,
+     "alt": 604.3468487066293,
+     "rumbo": 149.51424923024422,
+     "instante": "2026-12-02T19:06:42.231233+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0083",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0082",
+      "yaw": 112.75157582278621,
+      "pitch": -10.206398682038657,
+      "distanciaM": 11.1,
+      "text": "12,8 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0084",
+      "yaw": -60.41581404189617,
+      "pitch": -10.753935904661972,
+      "distanciaM": 10.406221401411049,
+      "text": "10,4 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0084": {
+    "type": "multires",
+    "northOffset": 149.22455053972294,
+    "gnss": {
+     "lat": -33.444904984489895,
+     "lon": -70.61872684526175,
+     "alt": 604.3704252159981,
+     "rumbo": 149.22455053972294,
+     "instante": "2026-12-02T19:06:43.032033+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0084",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0083",
+      "yaw": 119.8738846639269,
+      "pitch": -11.00430766000252,
+      "distanciaM": 10.406221578015877,
+      "text": "10,4 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0085",
+      "yaw": -55.10434772413991,
+      "pitch": -12.811667086014184,
+      "distanciaM": 8.696075370389753,
+      "text": "8,7 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0085": {
+    "type": "multires",
+    "northOffset": 148.98313496428852,
+    "gnss": {
+     "lat": -33.44491060350133,
+     "lon": -70.61863336245855,
+     "alt": 604.3928631030724,
+     "rumbo": 148.98313496428852,
+     "instante": "2026-12-02T19:06:43.699367+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0085",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0084",
+      "yaw": 125.13706811726462,
+      "pitch": -13.092486298615809,
+      "distanciaM": 8.696074810002788,
+      "text": "8,7 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0086",
+      "yaw": -48.8699852422298,
+      "pitch": -10.0751635981155,
+      "distanciaM": 11.1,
+      "text": "13,1 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0086": {
+    "type": "multires",
+    "northOffset": 148.62101160113693,
+    "gnss": {
+     "lat": -33.444931358471486,
+     "lon": -70.61849390800107,
+     "alt": 604.4257243102159,
+     "rumbo": 148.62101160113693,
+     "instante": "2026-12-02T19:06:44.700367+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0086",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0085",
+      "yaw": 131.4921404906762,
+      "pitch": -10.352661324226416,
+      "distanciaM": 11.1,
+      "text": "13,1 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0087",
+      "yaw": -42.940430547976916,
+      "pitch": -10.514868869734018,
+      "distanciaM": 10.590259226382933,
+      "text": "10,6 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0087": {
+    "type": "multires",
+    "northOffset": 148.33131291061565,
+    "gnss": {
+     "lat": -33.44495709951384,
+     "lon": -70.61838401560759,
+     "alt": 604.4600929517253,
+     "rumbo": 148.33131291061565,
+     "instante": "2026-12-02T19:06:45.501167+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0087",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0086",
+      "yaw": 137.34927256674814,
+      "pitch": -10.873948862634682,
+      "distanciaM": 10.590256313365819,
+      "text": "10,6 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0088",
+      "yaw": -37.33113555552143,
+      "pitch": -9.974497120654705,
+      "distanciaM": 11.1,
+      "text": "11,9 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0088": {
+    "type": "multires",
+    "northOffset": 147.99333110500748,
+    "gnss": {
+     "lat": -33.44499531065916,
+     "lon": -70.61826471953108,
+     "alt": 604.5112178390673,
+     "rumbo": 147.99333110500748,
+     "instante": "2026-12-02T19:06:46.435433+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0088",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0087",
+      "yaw": 143.00685469412832,
+      "pitch": -10.453088792623138,
+      "distanciaM": 11.1,
+      "text": "11,9 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     },
+     {
+      "type": "scene",
+      "sceneId": "0089",
+      "yaw": -30.8834387805681,
+      "pitch": -11.441243038533862,
+      "distanciaM": 9.736549145751367,
+      "text": "9,7 m",
+      "cssClass": "flecha flecha-adelante",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   },
+   "0089": {
+    "type": "multires",
+    "northOffset": 147.7519155295731,
+    "gnss": {
+     "lat": -33.44503521294551,
+     "lon": -70.61817130954988,
+     "alt": 604.5406905178776,
+     "rumbo": 147.7519155295731,
+     "instante": "2026-12-02T19:06:47.102767+00:00"
+    },
+    "multiRes": {
+     "basePath": "escenas/0089",
+     "path": "/%l/%s%y_%x",
+     "fallbackPath": "/fallback/%s",
+     "extension": "jpg",
+     "tileResolution": 512,
+     "maxLevel": 4,
+     "cubeResolution": 2440
+    },
+    "hotSpots": [
+     {
+      "type": "scene",
+      "sceneId": "0088",
+      "yaw": 149.35798748561172,
+      "pitch": -11.774073464291403,
+      "distanciaM": 9.736545597061863,
+      "text": "9,7 m",
+      "cssClass": "flecha flecha-atras",
+      "targetYaw": "sameAzimuth",
+      "targetPitch": "same"
+     }
+    ]
+   }
+  }
+ },
+ "modoNavegacion": "cursor",
+ "estiloFlecha": "dinamica",
+ "acento": "#1e90ff",
+ "zonaHoraria": "America/Santiago",
+ "minimapa": {
+  "visible": true,
+  "mapa": "google"
+ },
+ "escenasConContorno": [
+  "0001",
+  "0002",
+  "0003",
+  "0004",
+  "0005",
+  "0006",
+  "0007",
+  "0008",
+  "0009",
+  "0010",
+  "0011",
+  "0012",
+  "0013",
+  "0014",
+  "0015",
+  "0016",
+  "0017",
+  "0018",
+  "0019",
+  "0020",
+  "0021",
+  "0022",
+  "0023",
+  "0024",
+  "0025",
+  "0026",
+  "0027",
+  "0028",
+  "0029",
+  "0030",
+  "0031",
+  "0032",
+  "0033",
+  "0034",
+  "0035",
+  "0036",
+  "0037",
+  "0038",
+  "0039",
+  "0040",
+  "0041",
+  "0042",
+  "0043",
+  "0044",
+  "0045",
+  "0046",
+  "0047",
+  "0048",
+  "0049",
+  "0050",
+  "0051",
+  "0052",
+  "0053",
+  "0054",
+  "0055",
+  "0056",
+  "0057",
+  "0058",
+  "0059",
+  "0060",
+  "0061",
+  "0062",
+  "0063",
+  "0064",
+  "0065",
+  "0066",
+  "0067",
+  "0068",
+  "0069",
+  "0070",
+  "0071",
+  "0072",
+  "0073",
+  "0074",
+  "0075",
+  "0076",
+  "0077",
+  "0078",
+  "0079",
+  "0080",
+  "0081",
+  "0082",
+  "0083",
+  "0084",
+  "0085",
+  "0086",
+  "0087",
+  "0088",
+  "0089"
+ ],
+ "cursor": {
+  "sensibilidad": 78,
+  "tamano": 105,
+  "modoHotspot": "invisible",
+  "colorNormal": "#ffffff",
+  "opacidadNormal": 0.35,
+  "colorSeleccionado": "#ffffff",
+  "opacidadSeleccionado": 0.35,
+  "alturaCamaraM": 2.0,
+  "radioM": 0.4,
+  "fraccionTolerancia": 0.4,
+  "distanciaMaximaM": 25.0
+ },
+ "indicesSeleccion": [
+  37,
+  43,
+  48,
+  54,
+  60,
+  64,
+  70,
+  75,
+  81,
+  88,
+  99,
+  109,
+  117,
+  124,
+  130,
+  136,
+  143,
+  150,
+  157,
+  165,
+  171,
+  180,
+  199,
+  210,
+  221,
+  230,
+  238,
+  246,
+  254,
+  263,
+  271,
+  280,
+  290,
+  303,
+  499,
+  512,
+  522,
+  529,
+  536,
+  542,
+  548,
+  556,
+  565,
+  583,
+  786,
+  796,
+  804,
+  811,
+  817,
+  822,
+  827,
+  832,
+  837,
+  841,
+  846,
+  850,
+  854,
+  858,
+  862,
+  866,
+  871,
+  875,
+  880,
+  885,
+  889,
+  894,
+  899,
+  904,
+  909,
+  914,
+  919,
+  924,
+  928,
+  933,
+  937,
+  942,
+  946,
+  952,
+  956,
+  960,
+  965,
+  968,
+  973,
+  977,
+  981,
+  986,
+  990,
+  994,
+  998
+ ],
+ "puntosCad": [
+  "8c85b69cb55e40f08c522894b7a648d0",
+  "camino:8c85b69cb55e40f08c522894b7a648d0:1bf2c79fa35d480d90bcf7bb704dc25f:1/10",
+  "camino:8c85b69cb55e40f08c522894b7a648d0:1bf2c79fa35d480d90bcf7bb704dc25f:1/5",
+  "camino:8c85b69cb55e40f08c522894b7a648d0:1bf2c79fa35d480d90bcf7bb704dc25f:3/10",
+  "camino:8c85b69cb55e40f08c522894b7a648d0:1bf2c79fa35d480d90bcf7bb704dc25f:2/5",
+  "camino:8c85b69cb55e40f08c522894b7a648d0:1bf2c79fa35d480d90bcf7bb704dc25f:1/2",
+  "camino:8c85b69cb55e40f08c522894b7a648d0:1bf2c79fa35d480d90bcf7bb704dc25f:3/5",
+  "camino:8c85b69cb55e40f08c522894b7a648d0:1bf2c79fa35d480d90bcf7bb704dc25f:7/10",
+  "camino:8c85b69cb55e40f08c522894b7a648d0:1bf2c79fa35d480d90bcf7bb704dc25f:4/5",
+  "camino:8c85b69cb55e40f08c522894b7a648d0:1bf2c79fa35d480d90bcf7bb704dc25f:9/10",
+  "8366a7b92999403abdcaca7830a76cc9",
+  "camino:8366a7b92999403abdcaca7830a76cc9:8168a8fbfba14dbda30785511e84a93d:1/12",
+  "camino:8366a7b92999403abdcaca7830a76cc9:8168a8fbfba14dbda30785511e84a93d:1/6",
+  "camino:8366a7b92999403abdcaca7830a76cc9:8168a8fbfba14dbda30785511e84a93d:1/4",
+  "camino:8366a7b92999403abdcaca7830a76cc9:8168a8fbfba14dbda30785511e84a93d:1/3",
+  "camino:8366a7b92999403abdcaca7830a76cc9:8168a8fbfba14dbda30785511e84a93d:5/12",
+  "camino:8366a7b92999403abdcaca7830a76cc9:8168a8fbfba14dbda30785511e84a93d:1/2",
+  "camino:8366a7b92999403abdcaca7830a76cc9:8168a8fbfba14dbda30785511e84a93d:7/12",
+  "camino:8366a7b92999403abdcaca7830a76cc9:8168a8fbfba14dbda30785511e84a93d:2/3",
+  "camino:8366a7b92999403abdcaca7830a76cc9:8168a8fbfba14dbda30785511e84a93d:3/4",
+  "camino:8366a7b92999403abdcaca7830a76cc9:8168a8fbfba14dbda30785511e84a93d:5/6",
+  "camino:8366a7b92999403abdcaca7830a76cc9:8168a8fbfba14dbda30785511e84a93d:11/12",
+  "b4b19fb69cff427fa807ded0fdb64ea0",
+  "9591bdcca8be43adb9370611d9be5e0f",
+  "camino:9591bdcca8be43adb9370611d9be5e0f:6a1b872ea7bf4ed998f17155e5449d38:1/11",
+  "camino:9591bdcca8be43adb9370611d9be5e0f:6a1b872ea7bf4ed998f17155e5449d38:2/11",
+  "camino:9591bdcca8be43adb9370611d9be5e0f:6a1b872ea7bf4ed998f17155e5449d38:3/11",
+  "camino:9591bdcca8be43adb9370611d9be5e0f:6a1b872ea7bf4ed998f17155e5449d38:4/11",
+  "camino:9591bdcca8be43adb9370611d9be5e0f:6a1b872ea7bf4ed998f17155e5449d38:5/11",
+  "camino:9591bdcca8be43adb9370611d9be5e0f:6a1b872ea7bf4ed998f17155e5449d38:6/11",
+  "camino:9591bdcca8be43adb9370611d9be5e0f:6a1b872ea7bf4ed998f17155e5449d38:7/11",
+  "camino:9591bdcca8be43adb9370611d9be5e0f:6a1b872ea7bf4ed998f17155e5449d38:8/11",
+  "camino:9591bdcca8be43adb9370611d9be5e0f:6a1b872ea7bf4ed998f17155e5449d38:9/11",
+  "camino:9591bdcca8be43adb9370611d9be5e0f:6a1b872ea7bf4ed998f17155e5449d38:10/11",
+  "d15f24812a5e413c8ddb553a02d8e2b5",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:1/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:1/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:1/18",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:2/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:5/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:1/9",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:7/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:4/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:1/6",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:5/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:11/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:2/9",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:13/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:7/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:5/18",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:8/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:17/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:1/3",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:19/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:10/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:7/18",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:11/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:23/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:4/9",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:25/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:13/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:1/2",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:14/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:29/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:5/9",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:31/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:16/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:11/18",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:17/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:35/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:2/3",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:37/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:19/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:13/18",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:20/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:41/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:7/9",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:43/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:22/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:5/6",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:23/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:47/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:8/9",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:49/54",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:25/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:17/18",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:26/27",
+  "camino:d15f24812a5e413c8ddb553a02d8e2b5:de039195eb4245ae80d3fcbe9f23b06a:53/54",
+  "1dd67dfb1e1f43f4834e3a400e194f05"
+ ],
+ "inicio": {
+  "punto_cad": "8c85b69cb55e40f08c522894b7a648d0",
+  "vista": {
+   "rumbo_grados": 167.53799012374782,
+   "cabeceo_grados": -10.200353820374685,
+   "campo_grados": 100.0
+  }
+ }
+}
